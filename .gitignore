@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Prerequisites
 *.d
 
@@ -39,3 +40,9 @@
 
 # debug information files
 *.dwo
+=======
+math_program
+*.o
+.DS_Store
+
+>>>>>>> e484620 (HW1 Submission)
